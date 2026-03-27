@@ -1,0 +1,12 @@
+[gd_scene load_steps=2 format=3 uid="uid://bgk8ls8l5kctf"]
+
+[ext_resource type="PackedScene" uid="uid://bx014ft231ka6" path="res://Objects/Car/car.tscn" id="1_jjgbg"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1_jjgbg")]
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(8.170307, 5.765931)

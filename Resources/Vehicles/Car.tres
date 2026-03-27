@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="VehicleData" load_steps=2 format=3 uid="uid://vcrom77u1186"]
+
+[ext_resource type="Script" uid="uid://bv83ep6v50n5j" path="res://Util/Classes/vehicle_data.gd" id="1_iygux"]
+
+[resource]
+script = ExtResource("1_iygux")
+id = &"base_car"
+display_name = "Car"
+description = "Starter car."
+metadata/_custom_type_script = "uid://8u7i5ot6mknh"
